@@ -1,3 +1,4 @@
+
 "use client";
 
 import { useEffect, useRef, useState } from "react";
@@ -62,7 +63,7 @@ export default function Navbar() {
     return () => {
       document.body.style.overflow = "";
     };
-  }, [open ]);
+  }, [open]);
 
   useEffect(() => {
     if (searchOpen) setTimeout(() => searchInput.current?.focus(), 60);
@@ -107,7 +108,7 @@ export default function Navbar() {
       >
         <div className="mx-auto flex h-[76px] max-w-[1560px] items-center justify-between gap-4 px-5 md:px-8">
           <Link href="/" className="shrink-0 text-white" aria-label="SPACEX home">
-            <SpaceXLogo className="h-[22px] w-auto md:h-[26px]" />
+            <SpaceXLogo className="h-[30px] w-[112px] max-w-[112px] md:h-[34px] md:w-[150px] md:max-w-[150px]" />
           </Link>
 
           {/* Desktop centre nav */}
@@ -167,6 +168,7 @@ export default function Navbar() {
             >
               {searchOpen ? <X className="h-5 w-5" /> : <Search className="h-5 w-5" strokeWidth={1.75} />}
             </button>
+
             <Link
               href="/wishlist"
               className="relative hidden h-10 w-10 items-center justify-center rounded-full text-white/85 transition hover:bg-white/10 hover:text-white md:flex"
@@ -179,6 +181,7 @@ export default function Navbar() {
                 </span>
               )}
             </Link>
+
             <Link
               href="/compare"
               className="relative hidden h-10 w-10 items-center justify-center rounded-full text-white/85 transition hover:bg-white/10 hover:text-white md:flex"
@@ -191,6 +194,7 @@ export default function Navbar() {
                 </span>
               )}
             </Link>
+
             <Link
               href="/account"
               className="hidden h-10 w-10 items-center justify-center rounded-full text-white/85 transition hover:bg-white/10 hover:text-white md:flex"
@@ -198,7 +202,9 @@ export default function Navbar() {
             >
               <User className="h-[19px] w-[19px]" strokeWidth={1.75} />
             </Link>
+
             <span className="mx-1 hidden h-6 w-px bg-white/25 sm:block" aria-hidden="true" />
+
             <button
               onClick={() => setOpen(!open)}
               aria-label={open ? "Close menu" : "Open menu"}
@@ -231,6 +237,7 @@ export default function Navbar() {
                 </button>
               )}
             </form>
+
             <div className="mt-4">
               {q.trim().length >= 2 ? (
                 searching ? (
@@ -291,9 +298,11 @@ export default function Navbar() {
           <img src="/images/hero-rocket.jpg" onError={(e) => { const el = e.currentTarget; el.onerror = null; el.src = "https://images.pexels.com/photos/7327336/pexels-photo-7327336.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200"; }} alt="" className="h-full w-full object-cover object-top" />
           <div className="absolute inset-0 bg-gradient-to-b from-black via-black/60 to-black" />
         </div>
+
         <div className="relative shrink-0 px-6 pt-24 pb-3 md:px-12">
-          <SpaceXLogo className="menu-link h-[26px] w-auto text-white" />
+          <SpaceXLogo className="menu-link h-[26px] w-[132px] max-w-[132px] text-white" />
         </div>
+
         <nav className="relative mx-auto flex min-h-0 w-full max-w-[1500px] flex-1 flex-col justify-start gap-0 overflow-x-hidden overflow-y-auto overscroll-contain px-6 py-3 md:px-12 md:py-4" aria-label="Menu">
           {FULL_MENU.map((link, i) => (
             <Link
@@ -313,6 +322,7 @@ export default function Navbar() {
               {pathname === link.href && <span className="h-px w-10 bg-white/70" />}
             </Link>
           ))}
+
           <div
             className="menu-link mt-4 flex shrink-0 flex-wrap items-center gap-x-7 gap-y-3 border-t border-white/10 pt-5 text-[11px] tracking-[0.2em] text-white/50"
             style={{ transitionDelay: open ? "0.6s" : "0s" }}
