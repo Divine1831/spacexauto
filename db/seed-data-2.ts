@@ -254,7 +254,6 @@ export const SEED_VEHICLES_2: NewVehicle[] = [
     condition: "foreign-used",
     priceUsd: 320000,
     originalPriceUsd: 345000,
-    priceType: "fixed",
     samplePrice: true,
     priceType: "quote",
     mileageKm: 11200,
@@ -320,7 +319,7 @@ export const SEED_VEHICLES_2: NewVehicle[] = [
     dutyCleared: true,
     negotiable: false,
   },
-  {
+    {
     slug: "ram-1500-laramie-2022",
     name: "1500 Laramie",
     manufacturer: "RAM",
@@ -407,7 +406,6 @@ export const SEED_VEHICLES_2: NewVehicle[] = [
     subcategory: "Semi Tractor",
     condition: "used",
     priceUsd: 120000,
-    priceType: "starting-from",
     samplePrice: true,
     priceType: "quote",
     mileageKm: 210000,
