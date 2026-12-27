@@ -1,0 +1,4 @@
+import type { Metadata } from "next";
+import AssistantChat from "@/components/AssistantChat";
+export const metadata:Metadata={title:"SPACEX AI Assistant",description:"Get help navigating SPACEX Auto and its vehicle and property marketplace."};
+export default function AIPage(){return <div className="min-h-screen px-5 pb-20 pt-36 md:px-10 md:pt-44"><div className="mx-auto max-w-5xl"><p className="text-[10px] tracking-[.4em] text-white/45">INTELLIGENT PLATFORM GUIDE</p><h1 className="mt-5 text-4xl font-semibold md:text-6xl">MEET SPACEX AI.</h1><p className="mb-10 mt-5 max-w-2xl text-sm leading-7 text-white/55">Ask questions about how to use the platform, explore vehicle categories, compare listings and submit enquiries. Live AI responses require a server-side API key.</p><AssistantChat/></div></div>}
