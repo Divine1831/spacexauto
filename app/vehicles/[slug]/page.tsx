@@ -304,12 +304,6 @@ export default async function VehicleDetailPage({ params }: { params: Promise<{ 
               )}
             </div>
 
-            {false && vehicle.priceType === "quote" && (
-              <p className="mt-1 text-xs text-sky-200/80">
-                Final price confirmed on request — contact sales.
-              </p>
-            )}
-
             {isQuote && (
               <p className="mt-1 text-xs text-white/55">
                 Pricing is confirmed individually for the exact vehicle and specification.
